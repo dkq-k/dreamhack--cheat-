@@ -1,0 +1,21 @@
+git diff --no-index client_objdump client_old_objdump
+diff --git a/client_objdump b/client_old_objdump
+index 3bb7f8e..bcdd1bc 100644
+--- a/client_objdump
++++ b/client_old_objdump
+@@ -1,5 +1,5 @@
+
+-client:     file format elf64-x86-64
++client_old:     file format elf64-x86-64
+
+
+ Disassembly of section .init:
+@@ -656,7 +656,7 @@ Disassembly of section .text:
+     194c:      00
+     194d:      48 8d 05 ec 17 20 00    lea    0x2017ec(%rip),%rax        # 203140 <step>
+     1954:      8b 14 02                mov    (%rdx,%rax,1),%edx
+-    1957:      8b 45 ec                mov    -0x14(%rbp),%eax
++    1957:      8b 45 e0                mov    -0x20(%rbp),%eax
+     195a:      89 c1                   mov    %eax,%ecx
+     195c:      d3 e2                   shl    %cl,%edx
+     195e:      89 d0                   mov    %edx,%eax
